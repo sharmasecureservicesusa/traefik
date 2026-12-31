@@ -1,11 +1,6 @@
 name: Build and Publish Documentation
 
-on:
-  push:
-    branches:
-      - master
-      - v*
-
+on: workflow_dispatch
 jobs:
 
   docs:
